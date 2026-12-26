@@ -41,10 +41,7 @@ data class Affirmation(val text: String, @DrawableRes val image: Int)
 val affirmations = listOf(
     Affirmation("I am strong.", R.drawable.image1),
     Affirmation("I believe in myself.", R.drawable.image2),
-    Affirmation("Each day is a new chance to grow.", R.drawable.image3),
-    Affirmation("I am brave.", R.drawable.image4),
-    Affirmation("I can learn anything.", R.drawable.image1),
-    Affirmation("Small steps lead to big goals.", R.drawable.image2)
+    Affirmation("Each day is a new opportunity to grow.", R.drawable.image3)
 )
 
 @Composable
