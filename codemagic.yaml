@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 workflows:
   android-debug:
     name: Build affirmations
@@ -15,3 +16,6 @@ workflows:
           /tmp/gradle-8.11.1/bin/gradle assembleDebug --no-daemon --stacktrace
     artifacts:
       - "app/build/outputs/apk/debug/*.apk"
+=======
+
+>>>>>>> 8f1cdd604d92ea4d62bd9a508066d1497b40feee
